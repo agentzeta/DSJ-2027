@@ -1,0 +1,104 @@
+[
+  {
+    "slug": "01-liquidity-is-not-yield",
+    "title": "Liquidity Is Not Yield",
+    "deck": "Why a portfolio of tokenised-stock liquidity positions is a different financial proposition from a portfolio of stocks",
+    "words": 2961,
+    "tag": "Funds",
+    "parts": [
+      "01-liquidity-is-not-yield-01.md",
+      "01-liquidity-is-not-yield-02.md",
+      "01-liquidity-is-not-yield-03.md"
+    ]
+  },
+  {
+    "slug": "02-capital-for-autonomous-enterprises",
+    "title": "Who Funds the Autonomous Enterprise?",
+    "deck": "The emerging distinction between an AI agent's payment mechanism, operating budget and authority to spend",
+    "words": 2998,
+    "tag": "Infrastructure",
+    "parts": [
+      "02-capital-for-autonomous-enterprises-01.md",
+      "02-capital-for-autonomous-enterprises-02.md",
+      "02-capital-for-autonomous-enterprises-03.md"
+    ]
+  },
+  {
+    "slug": "03-primary-capital-formation",
+    "title": "The Onchain IPO Is Not a Token Launch",
+    "deck": "How programmable primary issuance could change capital formation\u2014and why markets still need institutions",
+    "words": 2790,
+    "tag": "Markets",
+    "parts": [
+      "03-primary-capital-formation-01.md",
+      "03-primary-capital-formation-02.md",
+      "03-primary-capital-formation-03.md"
+    ]
+  },
+  {
+    "slug": "04-ai-fund-manager-evidence",
+    "title": "The Evidence Behind an AI Fund Manager",
+    "deck": "Why a verifiable operating history matters more than an impressive backtest",
+    "words": 2096,
+    "tag": "Asset Management",
+    "parts": [
+      "04-ai-fund-manager-evidence-01.md",
+      "04-ai-fund-manager-evidence-02.md"
+    ]
+  },
+  {
+    "slug": "05-income-strips",
+    "title": "Who Owns the Next Dollar of Income?",
+    "deck": "Tokenised income strips, residual claims and the discipline of cashflow priority",
+    "words": 2120,
+    "tag": "Structured Finance",
+    "parts": [
+      "05-income-strips-01.md",
+      "05-income-strips-02.md"
+    ]
+  },
+  {
+    "slug": "06-closing-assurance",
+    "title": "The Last Mile of an Onchain IPO",
+    "deck": "Why closing assurance must connect the book, the cash and the securities register",
+    "words": 2035,
+    "tag": "Primary Markets",
+    "parts": [
+      "06-closing-assurance-01.md",
+      "06-closing-assurance-02.md"
+    ]
+  },
+  {
+    "slug": "07-corporate-actions",
+    "title": "The Rights After the Closing",
+    "deck": "Corporate actions are the operating test of tokenised securities",
+    "words": 2019,
+    "tag": "Corporate Actions",
+    "parts": [
+      "07-corporate-actions-01.md",
+      "07-corporate-actions-02.md"
+    ]
+  },
+  {
+    "slug": "08-fund-dealing-nav",
+    "title": "A Fund Has More Than One Clock",
+    "deck": "Why tokenised units cannot abolish valuation windows, redemption terms and accounting uncertainty",
+    "words": 2021,
+    "tag": "Fund Operations",
+    "parts": [
+      "08-fund-dealing-nav-01.md",
+      "08-fund-dealing-nav-02.md"
+    ]
+  },
+  {
+    "slug": "09-conformance-failure",
+    "title": "Markets Need Better Failure Evidence",
+    "deck": "How reproducible operational tests could make financial infrastructure easier to evaluate",
+    "words": 2188,
+    "tag": "Market Infrastructure",
+    "parts": [
+      "09-conformance-failure-01.md",
+      "09-conformance-failure-02.md"
+    ]
+  }
+]
